@@ -1,8 +1,10 @@
 [gd_scene format=4 uid="uid://dnjcex1kcynwq"]
 
 [ext_resource type="TileSet" uid="uid://44qenx68ciwu" path="res://assets/main_tile_set.tres" id="1_nnsk1"]
+[ext_resource type="Script" path="res://scenes/world.gd" id="2_world_script"]
 
 [node name="world" type="Node2D" unique_id=572744362]
+script = ExtResource("2_world_script")
 
 [node name="mainTileMap" type="TileMapLayer" parent="." unique_id=1444446496]
 texture_filter = 1
