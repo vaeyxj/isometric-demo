@@ -1,0 +1,366 @@
+{
+  "source": "forest_sheet_512.png",
+  "sheet_size": {
+    "w": 512,
+    "h": 512
+  },
+  "grid": {
+    "columns": 4,
+    "rows": 4,
+    "cell_size": 128
+  },
+  "sprites": [
+    {
+      "id": 1,
+      "name": "tree_oak",
+      "file": "01_tree_oak.png",
+      "cell_rect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 19,
+        "y": 18,
+        "w": 99,
+        "h": 108
+      },
+      "anchor_hint": {
+        "x": 49,
+        "y": 108,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 2,
+      "name": "tree_pine",
+      "file": "02_tree_pine.png",
+      "cell_rect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 31,
+        "y": 16,
+        "w": 73,
+        "h": 108
+      },
+      "anchor_hint": {
+        "x": 36,
+        "y": 108,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 3,
+      "name": "tree_blossom",
+      "file": "03_tree_blossom.png",
+      "cell_rect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 18,
+        "y": 24,
+        "w": 95,
+        "h": 99
+      },
+      "anchor_hint": {
+        "x": 47,
+        "y": 99,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 4,
+      "name": "tree_dead",
+      "file": "04_tree_dead.png",
+      "cell_rect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 25,
+        "y": 26,
+        "w": 83,
+        "h": 99
+      },
+      "anchor_hint": {
+        "x": 41,
+        "y": 99,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 5,
+      "name": "bush_round",
+      "file": "05_bush_round.png",
+      "cell_rect": {
+        "x": 0,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 21,
+        "y": 36,
+        "w": 93,
+        "h": 70
+      },
+      "anchor_hint": {
+        "x": 46,
+        "y": 70,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 6,
+      "name": "mushrooms_red",
+      "file": "06_mushrooms_red.png",
+      "cell_rect": {
+        "x": 128,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 30,
+        "y": 36,
+        "w": 76,
+        "h": 68
+      },
+      "anchor_hint": {
+        "x": 38,
+        "y": 68,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 7,
+      "name": "fern",
+      "file": "07_fern.png",
+      "cell_rect": {
+        "x": 256,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 19,
+        "y": 33,
+        "w": 97,
+        "h": 74
+      },
+      "anchor_hint": {
+        "x": 48,
+        "y": 74,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 8,
+      "name": "flowers_wild",
+      "file": "08_flowers_wild.png",
+      "cell_rect": {
+        "x": 384,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 24,
+        "y": 32,
+        "w": 83,
+        "h": 77
+      },
+      "anchor_hint": {
+        "x": 41,
+        "y": 77,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 9,
+      "name": "rock_cluster",
+      "file": "09_rock_cluster.png",
+      "cell_rect": {
+        "x": 0,
+        "y": 256,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 20,
+        "y": 25,
+        "w": 93,
+        "h": 69
+      },
+      "anchor_hint": {
+        "x": 46,
+        "y": 69,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 10,
+      "name": "stump_moss",
+      "file": "10_stump_moss.png",
+      "cell_rect": {
+        "x": 128,
+        "y": 256,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 25,
+        "y": 26,
+        "w": 83,
+        "h": 71
+      },
+      "anchor_hint": {
+        "x": 41,
+        "y": 71,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 11,
+      "name": "pinecones",
+      "file": "11_pinecones.png",
+      "cell_rect": {
+        "x": 256,
+        "y": 256,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 29,
+        "y": 24,
+        "w": 75,
+        "h": 70
+      },
+      "anchor_hint": {
+        "x": 37,
+        "y": 70,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 12,
+      "name": "nest_eggs",
+      "file": "12_nest_eggs.png",
+      "cell_rect": {
+        "x": 384,
+        "y": 256,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 18,
+        "y": 30,
+        "w": 94,
+        "h": 65
+      },
+      "anchor_hint": {
+        "x": 47,
+        "y": 65,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 13,
+      "name": "fence_wood",
+      "file": "13_fence_wood.png",
+      "cell_rect": {
+        "x": 0,
+        "y": 384,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 25,
+        "y": 13,
+        "w": 86,
+        "h": 85
+      },
+      "anchor_hint": {
+        "x": 43,
+        "y": 85,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 14,
+      "name": "bridge_small",
+      "file": "14_bridge_small.png",
+      "cell_rect": {
+        "x": 128,
+        "y": 384,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 17,
+        "y": 20,
+        "w": 103,
+        "h": 72
+      },
+      "anchor_hint": {
+        "x": 51,
+        "y": 72,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 15,
+      "name": "campfire",
+      "file": "15_campfire.png",
+      "cell_rect": {
+        "x": 256,
+        "y": 384,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 28,
+        "y": 13,
+        "w": 76,
+        "h": 81
+      },
+      "anchor_hint": {
+        "x": 38,
+        "y": 81,
+        "description": "bottom_center"
+      }
+    },
+    {
+      "id": 16,
+      "name": "barrel_wood",
+      "file": "16_barrel_wood.png",
+      "cell_rect": {
+        "x": 384,
+        "y": 384,
+        "w": 128,
+        "h": 128
+      },
+      "trim_rect_in_cell": {
+        "x": 35,
+        "y": 5,
+        "w": 63,
+        "h": 91
+      },
+      "anchor_hint": {
+        "x": 31,
+        "y": 91,
+        "description": "bottom_center"
+      }
+    }
+  ]
+}
